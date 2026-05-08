@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario HTML y CSS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Formularios HTML y CSS</h1>
+
+    <div class="todo">
+
+        <h2>Ingrese sus datos</h2>
+
+        <form action="/action_page.php">
+
+            <div class="uno">
+                <label for="fname">Ingrese su nombre:</label><br>
+                <input type="text" id="fname" name="fname">
+            </div>
+
+            <div class="uno">
+                <label for="correo">Ingrese su correo electrónico:</label><br>
+                <input type="email" id="correo" name="correo">
+            </div>
+
+            <div class="uno">
+                <label for="curso">Seleccione su carrera:</label><br>
+
+                <select id="curso" name="curso">
+                    <option>Bachillerato en Computación</option>
+                    <option>Bachillerato en Diseño Gráfico A</option>
+                    <option>Bachillerato en Diseño Gráfico B</option>
+                    <option>Ciencias y Letras</option>
+                    <option>Magisterio</option>
+                </select>
+            </div>
+
+            <div class="uno">
+                <label for="mensaje">Comentarios:</label><br>
+
+                <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+            </div>
+
+            <div class="uno">
+                <input type="submit" value="Enviar">
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
